@@ -1,0 +1,22 @@
+# Core
+xarray>=0.20.0
+netCDF4>=1.6.0
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# Geo & Maps
+geopandas>=0.12.0
+shapely>=1.8.0
+fiona>=1.8.0
+pyproj>=3.0.0
+cartopy>=0.20.0
+
+# Plotting
+matplotlib>=3.5.0
+seaborn>=0.11.0
+cmocean>=2.0  # (falls du Ozean-Farben nutzt)
+palettable>=3.3.0
+
+# Utilities
+tqdm>=4.64.0  # (für Fortschrittsbalken)
